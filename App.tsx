@@ -234,6 +234,30 @@ const App: React.FC = () => {
   const isAndroid = typeof navigator !== 'undefined' && /android/i.test(navigator.userAgent);
   const MOCKUP_STORE_URL = isAndroid ? GOOGLE_PLAY_URL : APPLE_STORE_URL;
 
+  // Mobile sticky download bar: shows once the hero download buttons have scrolled away,
+  // hides again over the footer so it never covers the footer links.
+  const heroCtaRef = useRef<HTMLDivElement>(null);
+  const footerRef = useRef<HTMLElement>(null);
+  const [heroCtaPassed, setHeroCtaPassed] = useState(false);
+  const [footerVisible, setFooterVisible] = useState(false);
+  useEffect(() => {
+    if (typeof IntersectionObserver === 'undefined') return;
+    const observers: IntersectionObserver[] = [];
+    if (heroCtaRef.current) {
+      const o = new IntersectionObserver(([entry]) => {
+        setHeroCtaPassed(!entry.isIntersecting && entry.boundingClientRect.top < 0);
+      });
+      o.observe(heroCtaRef.current);
+      observers.push(o);
+    }
+    if (footerRef.current) {
+      const o = new IntersectionObserver(([entry]) => setFooterVisible(entry.isIntersecting));
+      o.observe(footerRef.current);
+      observers.push(o);
+    }
+    return () => observers.forEach((o) => o.disconnect());
+  }, [currentPage]);
+
   const currentRoleData = (t.roles as any)[activeRole];
   const roleDescription = currentRoleData.desc;
 
@@ -486,7 +510,7 @@ const App: React.FC = () => {
               </div>
 
               {/* App Store & Google Play CTA Buttons */}
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto mt-auto">
+              <div ref={heroCtaRef} data-cta="hero" className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto mt-auto">
                 <a 
                   href={APPLE_STORE_URL} 
                   target="_blank" 
@@ -516,7 +540,17 @@ const App: React.FC = () => {
               {/* What is free vs premium, right where people decide to download */}
               <p className="mt-4 flex items-start gap-2 text-xs sm:text-sm text-white/80 max-w-2xl text-pretty">
                 <CheckCircle2 size={16} className="text-[#5CE1E6] shrink-0 mt-0.5" />
-                <span>{t.hero.offer}</span>
+                <span>
+                  {t.hero.offer}
+                  {' · '}
+                  <a
+                    href={pageUrl('pricing')}
+                    onClick={(e) => goToPage('pricing', e)}
+                    className="font-semibold text-white underline decoration-[#5CE1E6] underline-offset-4 hover:text-[#5CE1E6] transition-colors"
+                  >
+                    {lang === 'fr' ? 'Premium dès 19,99 $/mois' : 'Premium from $19.99/month'}
+                  </a>
+                </span>
               </p>
             </motion.div>
 
@@ -833,7 +867,7 @@ const App: React.FC = () => {
         </>
       )}
 
-      <footer className="py-12 md:py-20 lg:py-32 px-4 border-t border-white/5 bg-[#001f30]">
+      <footer ref={footerRef} className="py-12 md:py-20 lg:py-32 px-4 border-t border-white/5 bg-[#001f30]">
         <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 lg:gap-20">
           <div className="col-span-1 sm:col-span-2">
             <div className="flex items-center gap-3 mb-6 md:mb-8">
@@ -880,6 +914,42 @@ const App: React.FC = () => {
           </div>
         </div>
       </footer>
+      {/* Mobile sticky download bar (home page only) */}
+      {currentPage === 'home' && (
+        <div
+          data-cta="sticky-mobile"
+          aria-hidden={!(heroCtaPassed && !footerVisible && !isMobileMenuOpen && !isAppointmentOpen)}
+          className={`lg:hidden fixed inset-x-0 bottom-0 z-40 px-3 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] bg-[#001726]/95 backdrop-blur border-t border-white/10 shadow-[0_-8px_24px_rgba(0,0,0,0.35)] transition-transform duration-300 ${
+            heroCtaPassed && !footerVisible && !isMobileMenuOpen && !isAppointmentOpen ? 'translate-y-0' : 'translate-y-full pointer-events-none'
+          }`}
+        >
+          <div className="max-w-xl mx-auto flex items-center gap-3">
+            <div className="flex-1 min-w-0">
+              <div className="text-white font-bold text-sm leading-tight">
+                {lang === 'fr' ? "L'app est gratuite" : 'The app is free'}
+              </div>
+              <a
+                href={pageUrl('pricing')}
+                onClick={(e) => goToPage('pricing', e)}
+                tabIndex={heroCtaPassed && !footerVisible ? 0 : -1}
+                className="text-[11px] text-white/70 underline underline-offset-2 hover:text-white"
+              >
+                {lang === 'fr' ? 'Premium dès 19,99 $/mois' : 'Premium from $19.99/month'}
+              </a>
+            </div>
+            <a
+              href={MOCKUP_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              tabIndex={heroCtaPassed && !footerVisible ? 0 : -1}
+              className="shrink-0 inline-flex items-center gap-2 bg-[#005776] hover:bg-[#006b91] text-white px-4 py-3 rounded-xl font-bold text-sm shadow-lg shadow-[#005776]/40"
+            >
+              {isAndroid ? <PlayCircle size={18} className="text-[#5CE1E6]" /> : <Apple size={18} />}
+              {lang === 'fr' ? 'Télécharger' : 'Download'}
+            </a>
+          </div>
+        </div>
+      )}
       <AppointmentModal 
         isOpen={isAppointmentOpen} 
         onClose={() => setIsAppointmentOpen(false)} 

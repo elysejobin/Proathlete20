@@ -145,7 +145,8 @@
         var a = e.target.closest && e.target.closest('a[href]');
         if (!a || typeof gtag !== 'function') return;
         var name = a.href.indexOf('apps.apple.com') > -1 ? 'click_app_store' : a.href.indexOf('play.google.com') > -1 ? 'click_google_play' : null;
-        if (name) gtag('event', name, { link_url: a.href, link_page: location.pathname });
+        var box = a.closest('[data-cta]');
+        if (name) gtag('event', name, { link_url: a.href, link_page: location.pathname, cta_location: box ? box.getAttribute('data-cta') : 'other' });
       }, true);
     </script>
     <script src="https://cdn.tailwindcss.com"></script>
