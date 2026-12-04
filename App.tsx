@@ -926,7 +926,7 @@ const App: React.FC = () => {
           <div className="max-w-xl mx-auto flex items-center gap-3">
             <div className="flex-1 min-w-0">
               <div className="text-white font-bold text-sm leading-tight">
-                {lang === 'fr' ? "L'app est gratuite" : 'The app is free'}
+                {lang === 'fr' ? 'Débutez votre entraînement gratuitement' : 'Start training for free'}
               </div>
               <a
                 href={pageUrl('pricing')}
