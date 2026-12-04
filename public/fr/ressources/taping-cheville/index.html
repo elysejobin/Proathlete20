@@ -45,7 +45,8 @@
       var a = e.target.closest && e.target.closest('a[href]');
       if (!a || typeof gtag !== 'function') return;
       var name = a.href.indexOf('apps.apple.com') > -1 ? 'click_app_store' : a.href.indexOf('play.google.com') > -1 ? 'click_google_play' : (a.href.indexOf('clientclub.net') > -1 || /\/(formation-4-piliers|formation-coachs|4-pillars-course|coaches-course|trousse-soccer|trousse-basketball|soccer-starter-kit|basketball-starter-kit)\//.test(a.href)) ? 'click_free_resource' : null;
-      if (name) gtag('event', name, { link_url: a.href, link_page: location.pathname });
+      var box = a.closest('[data-cta]');
+      if (name) gtag('event', name, { link_url: a.href, link_page: location.pathname, cta_location: box ? box.getAttribute('data-cta') : 'other' });
     }, true);
   </script>
   <script type="application/ld+json">
@@ -229,7 +230,7 @@
 
     <div class="callout highlight"><strong>À retenir :</strong> Le taping de la cheville est une pratique courante dans le sport, que ce soit pour stabiliser la cheville en fin de réadaptation après une entorse, lors d'un retour au jeu sécuritaire ou pour prévenir de futures blessures. Bien appliquer le taping est important, mais comprendre son efficacité et connaître les meilleures stratégies de prévention des entorses l'est encore plus.</div>
     <p class="lead">Cet article s'adresse aux athlètes, aux entraîneurs et aux parents qui ont déjà été confrontés à une entorse de la cheville dans le sport, ou qui pourraient l'être un jour. Vous apprendrez comment bien appliquer un taping de cheville, mais aussi quelles sont les meilleures pratiques pour favoriser la guérison et prévenir les récidives.</p>
-    <div class="cta-inline">
+    <div class="cta-inline" data-cta="top">
       <p><strong>Programme gratuit de prévention de la cheville</strong> : exercices guidés en vidéo dans l'application PRO ATHLETE.</p>
       <div class="buttons">
         <a class="btn" href="https://apps.apple.com/ca/app/pro-athlete-training-app/id6768344217">App Store</a>
@@ -261,6 +262,16 @@
     <p>Nous vous recommandons de vous exercer à déchirer quelques morceaux de ruban avant de commencer. C'est d'ailleurs une technique que nous pratiquons à l'école de physiothérapie, puisqu'elle n'est pas aussi simple qu'elle en a l'air au début!</p>
     <p><strong>Visionnez la vidéo complète pour apprendre comment appliquer correctement le taping de la cheville.</strong> La technique présentée est particulièrement adaptée au retour au jeu et à la prévention des récidives (situations 2 et 3 mentionnées précédemment).</p>
     <div class="video" id="video-taping"><iframe src="https://www.youtube-nocookie.com/embed/vWi5oWwF3bo" title="Comment faire un taping de cheville – PRO ATHLETE" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
+    <div class="cta-mid" data-cta="milieu">
+      <span class="kicker">Et après le taping?</span>
+      <p class="cta-mid-title">Le taping protège. Les exercices préviennent.</p>
+      <p>Le programme gratuit de prévention de la cheville de l'application PRO ATHLETE vous guide en vidéo, exercice par exercice, 2 à 3 fois par semaine.</p>
+      <div class="buttons">
+        <a class="btn" href="https://apps.apple.com/ca/app/pro-athlete-training-app/id6768344217">Télécharger sur l'App Store</a>
+        <a class="btn secondary" href="https://play.google.com/store/apps/details?id=ca.proathlete.proathlete">Télécharger sur Google Play</a>
+      </div>
+    </div>
 
     <h2>2. Le taping est-il la meilleure façon de protéger la cheville et de prévenir les entorses?</h2>
     <p>Selon les études scientifiques, le taping de la cheville peut être une stratégie efficace pour réduire le risque d'entorse, particulièrement chez les athlètes ayant déjà subi cette blessure.</p>
@@ -300,7 +311,7 @@
     <p>Après chaque réception, prenez environ 5 secondes pour stabiliser votre position avant de poursuivre. <strong>L'objectif est de travailler la stabilité et le contrôle de la cheville, et non la vitesse d'exécution.</strong></p>
     <p class="prescription"><strong>Prescription : 3 séries de 2 tours complets de la croix</strong></p>
 
-    <div class="cta">
+    <div class="cta" data-cta="bottom">
       <h2>Prévenez les entorses de la cheville avec PRO ATHLETE</h2>
       <p>Téléchargez gratuitement l'application PRO ATHLETE pour accéder à des exercices et à des programmes de prévention des entorses de la cheville.</p>
       <div class="buttons">

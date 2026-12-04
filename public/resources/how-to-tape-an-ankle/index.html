@@ -45,7 +45,8 @@
       var a = e.target.closest && e.target.closest('a[href]');
       if (!a || typeof gtag !== 'function') return;
       var name = a.href.indexOf('apps.apple.com') > -1 ? 'click_app_store' : a.href.indexOf('play.google.com') > -1 ? 'click_google_play' : (a.href.indexOf('clientclub.net') > -1 || /\/(formation-4-piliers|formation-coachs|4-pillars-course|coaches-course|trousse-soccer|trousse-basketball|soccer-starter-kit|basketball-starter-kit)\//.test(a.href)) ? 'click_free_resource' : null;
-      if (name) gtag('event', name, { link_url: a.href, link_page: location.pathname });
+      var box = a.closest('[data-cta]');
+      if (name) gtag('event', name, { link_url: a.href, link_page: location.pathname, cta_location: box ? box.getAttribute('data-cta') : 'other' });
     }, true);
   </script>
   <script type="application/ld+json">
@@ -229,7 +230,7 @@
 
     <div class="callout highlight"><strong>Key takeaway:</strong> Ankle taping is common in sports, whether it's to help stabilize the ankle at the end of an ankle sprain rehab, when it's safe for the athlete to return to play, or to prevent future sprains. How you tape the ankle matters, but knowing the facts about taping and sprain prevention matters even more.</div>
     <p class="lead">This article is for athletes, coaches and parents who have dealt with, or will deal with, ankle sprains in sports. You will learn how to properly tape an ankle, and the best practices for ankle sprains.</p>
-    <div class="cta-inline">
+    <div class="cta-inline" data-cta="top">
       <p><strong>Free ankle sprain prevention program</strong>: guided video exercises in the PRO ATHLETE app.</p>
       <div class="buttons">
         <a class="btn" href="https://apps.apple.com/ca/app/pro-athlete-training-app/id6768344217">App Store</a>
@@ -259,6 +260,16 @@
     <p>We suggest practising ripping a few pieces of tape before doing the actual taping. We actually practise this in physio school, because it's not that easy at first!</p>
     <p><strong>Watch the full video to see the ankle taping technique.</strong> This technique is recommended for return-to-play taping and sprain prevention (situations 2 and 3 above).</p>
     <div class="video" id="video-taping"><iframe src="https://www.youtube-nocookie.com/embed/vWi5oWwF3bo" title="How to tape an ankle – PRO ATHLETE" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
+    <div class="cta-mid" data-cta="middle">
+      <span class="kicker">After taping, what's next?</span>
+      <p class="cta-mid-title">Taping protects. Exercises prevent.</p>
+      <p>The free ankle sprain prevention program in the PRO ATHLETE app guides you through each exercise on video, 2 to 3 times a week.</p>
+      <div class="buttons">
+        <a class="btn" href="https://apps.apple.com/ca/app/pro-athlete-training-app/id6768344217">Download on the App Store</a>
+        <a class="btn secondary" href="https://play.google.com/store/apps/details?id=ca.proathlete.proathlete">Get it on Google Play</a>
+      </div>
+    </div>
 
     <h2>2. Is ankle taping the best way to prevent future sprains?</h2>
     <p>According to studies, ankle taping can be a great way to prevent ankle sprains. <strong>But there is one consistent message: taping should NOT replace proprioception and strength exercises.</strong> Taping can help prevent sprains, but if the athlete has reduced proprioception and strength, the risk of spraining the ankle can remain high, and they can experience recurring sprains in the future.</p>
@@ -292,7 +303,7 @@
     <p>Stand on one leg in the middle of an imaginary cross. Hop forward, landing on the ball of your foot (heel not touching the ground). Hold for 5 seconds to stabilize, then hop back to the centre. Then hop to the right, backwards, to the left and forward again. Always hold about 5 seconds after each landing: this is a stability exercise, not a speed exercise.</p>
     <p class="prescription"><strong>3 sets, twice around your cross</strong></p>
 
-    <div class="cta">
+    <div class="cta" data-cta="bottom">
       <h2>Prevent ankle sprains with PRO ATHLETE</h2>
       <p>Download the PRO ATHLETE app for free ankle sprain prevention exercises.</p>
       <div class="buttons">

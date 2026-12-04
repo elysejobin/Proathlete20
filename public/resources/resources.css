@@ -125,6 +125,15 @@ td:first-child { font-weight: 700; white-space: nowrap; }
 .cta-inline p { margin: 0; flex: 1 1 260px; font-size: 16px; }
 .cta-inline .buttons { display: flex; gap: 10px; flex-wrap: wrap; }
 .cta-inline .btn { padding: 10px 18px; font-size: 14px; }
+.cta-mid {
+  background: linear-gradient(135deg, #00577B, #002337); border: 1px solid rgba(124,196,228,0.35);
+  border-left: 4px solid var(--cyan); border-radius: 16px; padding: 22px 24px; margin: 36px 0;
+}
+.cta-mid .kicker { display: block; color: var(--cyan); font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
+.cta-mid .cta-mid-title { font-family: 'Oswald', sans-serif; font-size: 24px; font-weight: 700; line-height: 1.2; margin: 0 0 8px; }
+.cta-mid p { margin: 0 0 16px; }
+.cta-mid .buttons { display: flex; gap: 10px; flex-wrap: wrap; }
+@media (max-width: 520px) { .cta-mid .buttons .btn { flex: 1 1 100%; justify-content: center; } }
 .faq details { border-bottom: 1px solid var(--line); padding: 14px 0; }
 .faq summary { cursor: pointer; font-weight: 700; font-size: 18px; }
 .faq details p { margin: 10px 0 0; }
