@@ -40,7 +40,7 @@ const Programs: React.FC<ProgramsProps> = ({ lang, storeUrl, onContactClick, onP
               {lang === 'fr' ? 'Accueil' : 'Home'}
             </a>
             <span className="text-white/20">/</span>
-            <span className="text-white/80">{lang === 'fr' ? 'Programmes' : 'Programs'}</span>
+            <span className="text-white/80">{lang === 'fr' ? 'Programmes d\'entraînement' : 'Training programs'}</span>
           </div>
         )}
         {/* Heading */}
