@@ -61,6 +61,18 @@
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.proathlete.ca/fr/ressources/" />
   </url>
   <url>
+    <loc>https://www.proathlete.ca/resources/injury-prevention/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.proathlete.ca/resources/injury-prevention/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.proathlete.ca/fr/ressources/prevention-blessures-sportives/" />
+  </url>
+  <url>
+    <loc>https://www.proathlete.ca/fr/ressources/prevention-blessures-sportives/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.proathlete.ca/resources/injury-prevention/" />
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.proathlete.ca/fr/ressources/prevention-blessures-sportives/" />
+  </url>
+  <url>
     <loc>https://www.proathlete.ca/resources/achilles-tendon-health/</loc>
     <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.proathlete.ca/resources/achilles-tendon-health/" />
