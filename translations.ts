@@ -270,7 +270,7 @@ export const translations = {
       home: "Accueil",
       mission: "Mission",
       founder: "Fondatrices",
-      programs: "Programmes",
+      programs: "Programmes d'entraînement",
       features: "Fonctionnalités",
       pricing: "Tarifs",
       waitlist: "Liste d'attente",

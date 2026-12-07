@@ -303,13 +303,13 @@ const App: React.FC = () => {
                     key={item}
                     href={pageUrl(page)}
                     onClick={(e) => goToPage(page, e)}
-                    className={`transition-all duration-300 px-3 py-1.5 rounded-full ${
+                    className={`transition-all duration-300 px-3 py-1.5 ${item === 'Programs' && lang === 'fr' ? 'rounded-2xl text-center leading-[1.35]' : 'rounded-full'} ${
                       currentPage === page
                         ? 'bg-[#5CE1E6] text-[#002337] font-black shadow-lg shadow-[#5CE1E6]/20'
                         : 'hover:text-[#5CE1E6] text-white/80'
                     }`}
                   >
-                    {label}
+                    {item === 'Programs' && lang === 'fr' ? <>Programmes<br />d'entraînement</> : label}
                   </a>
                 );
               }
