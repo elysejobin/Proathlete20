@@ -49,6 +49,16 @@
               "en": "Mobility and recovery exercises.",
               "fr": "Des exercices de mobilité et de récupération."
             }
+          },
+          {
+            "title": {
+              "en": "Video and technique for every exercise",
+              "fr": "Vidéo et technique pour chaque exercice"
+            },
+            "text": {
+              "en": "A demonstration video and a technical description of each exercise.",
+              "fr": "Une vidéo de démonstration et une description technique de chaque exercice."
+            }
           }
         ]
       },
