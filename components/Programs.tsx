@@ -162,6 +162,12 @@ const Programs: React.FC<ProgramsProps> = ({ lang, storeUrl, onContactClick, onP
                 );
               })}
             </div>
+            {/* One CTA for the Free, Athlete Premium and Coach Premium cards (the Organization card has its own) */}
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 mt-6 md:mt-8">
+              <div className="md:col-span-2 xl:col-span-3 border-t border-[#5CE1E6]/30 pt-6 flex justify-center">
+                <StoreCta label={data.pageCta[lang]} center />
+              </div>
+            </div>
           </div>
         )}
 
