@@ -104,7 +104,7 @@ export const translations = {
     founder: {
       tag: "MEET THE FOUNDERS",
       title: "BUILT BY PHYSIOTHERAPISTS WHO KNOW THE REALITY OF THE GAME",
-      quote: "Performance starts with health, driven by the right exercises.",
+      quote: "Performance starts with being injury-free.",
       founder1: {
         name: "Elyse Jobin",
         role: "Founder & CEO",
@@ -340,7 +340,7 @@ export const translations = {
     founder: {
       tag: "LES FONDATRICES",
       title: "CONÇU PAR DES PHYSIOTHÉRAPEUTES QUI CONNAISSENT LA RÉALITÉ SUR LE TERRAIN",
-      quote: "La performance commence par la santé, grâce aux bons exercices.",
+      quote: "La performance commence sans blessure.",
       founder1: {
         name: "Elyse Jobin",
         role: "Fondatrice et PDG",
