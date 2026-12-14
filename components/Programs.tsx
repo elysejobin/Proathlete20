@@ -128,7 +128,7 @@ const Programs: React.FC<ProgramsProps> = ({ lang, storeUrl, onContactClick, onP
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-black italic uppercase tracking-tight text-white mb-3">{data.features.title[lang]}</h2>
               <p className="text-white/80 text-sm sm:text-base md:text-lg max-w-2xl mx-auto">{data.features.subtitle[lang]}</p>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5">
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5 md:gap-y-8">
               {data.features.plans.filter(p => !('standby' in p && p.standby)).map(plan => {
                 const hl = 'highlight' in plan && plan.highlight;
                 return (
