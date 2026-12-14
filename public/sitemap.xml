@@ -25,18 +25,6 @@
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.proathlete.ca/fr/programmes/" />
   </url>
   <url>
-    <loc>https://www.proathlete.ca/features/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.proathlete.ca/features/" />
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.proathlete.ca/fr/fonctionnalites/" />
-  </url>
-  <url>
-    <loc>https://www.proathlete.ca/fr/fonctionnalites/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.proathlete.ca/features/" />
-    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.proathlete.ca/fr/fonctionnalites/" />
-  </url>
-  <url>
     <loc>https://www.proathlete.ca/pricing/</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.proathlete.ca/pricing/" />

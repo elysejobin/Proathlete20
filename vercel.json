@@ -70,19 +70,19 @@
     { "source": "/en/prevention-performance-program/", "destination": "/programs/", "permanent": true },
     { "source": "/en/about/", "destination": "/", "permanent": true },
     { "source": "/en/index/", "destination": "/", "permanent": true },
-    { "source": "/fr/index/", "destination": "/fr/", "permanent": true }
+    { "source": "/fr/index/", "destination": "/fr/", "permanent": true },
+    { "source": "/features", "destination": "/programs/#features", "permanent": true },
+    { "source": "/features/", "destination": "/programs/#features", "permanent": true },
+    { "source": "/fr/fonctionnalites", "destination": "/fr/programmes/#features", "permanent": true },
+    { "source": "/fr/fonctionnalites/", "destination": "/fr/programmes/#features", "permanent": true }
   ],
   "rewrites": [
     { "source": "/programs", "destination": "/programs/index.html" },
     { "source": "/programs/", "destination": "/programs/index.html" },
-    { "source": "/features", "destination": "/features/index.html" },
-    { "source": "/features/", "destination": "/features/index.html" },
     { "source": "/pricing", "destination": "/pricing/index.html" },
     { "source": "/pricing/", "destination": "/pricing/index.html" },
     { "source": "/fr/programmes", "destination": "/fr/programmes/index.html" },
     { "source": "/fr/programmes/", "destination": "/fr/programmes/index.html" },
-    { "source": "/fr/fonctionnalites", "destination": "/fr/fonctionnalites/index.html" },
-    { "source": "/fr/fonctionnalites/", "destination": "/fr/fonctionnalites/index.html" },
     { "source": "/fr/tarifs", "destination": "/fr/tarifs/index.html" },
     { "source": "/fr/tarifs/", "destination": "/fr/tarifs/index.html" }
   ]

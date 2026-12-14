@@ -18,14 +18,6 @@
       "fr": "Programmes de force, de prévention des blessures, d'échauffement et de récupération pour athlètes, coachs et organisations, conçus par des physiothérapeutes et kinésiologues."
     }
   },
-  "features": {
-    "path": { "en": "/features/", "fr": "/fr/fonctionnalites/" },
-    "title": { "en": "Features | PRO ATHLETE", "fr": "Fonctionnalités | PRO ATHLETE" },
-    "description": {
-      "en": "Compare what each PRO ATHLETE plan includes: warm-ups, strength and prevention programs, recovery, tracking and support.",
-      "fr": "Comparez ce qu'inclut chaque forfait PRO ATHLETE : échauffements, programmes de force et de prévention, récupération, suivi et accompagnement."
-    }
-  },
   "pricing": {
     "path": { "en": "/pricing/", "fr": "/fr/tarifs/" },
     "title": { "en": "Pricing | PRO ATHLETE", "fr": "Tarifs | PRO ATHLETE" },

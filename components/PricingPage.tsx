@@ -31,7 +31,7 @@ export const PricingPage: React.FC<PricingPageProps> = ({
         badge: 'FONCTIONNALITÉS',
         title: 'Tout ce qui est inclus dans chaque forfait.',
         subtitle: "Comparez ce qu'offre chaque forfait PRO ATHLETE, de la version gratuite aux organisations sportives : échauffements, programmes de force et de prévention, récupération, suivi et accompagnement.",
-        toFeatures: 'Comparer toutes les fonctionnalités',
+        toFeatures: 'Voir toutes les fonctionnalités',
         toPricing: 'Voir les tarifs',
       }
     : {
@@ -39,7 +39,7 @@ export const PricingPage: React.FC<PricingPageProps> = ({
         badge: 'FEATURES',
         title: 'Everything included in each plan.',
         subtitle: 'Compare what each PRO ATHLETE plan offers, from the free version to sports organizations: warm-ups, strength and prevention programs, recovery, tracking and support.',
-        toFeatures: 'Compare all features',
+        toFeatures: 'See all features',
         toPricing: 'See pricing',
       };
   const [isYearly, setIsYearly] = useState(false);
