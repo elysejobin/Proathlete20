@@ -68,7 +68,12 @@ const Programs: React.FC<ProgramsProps> = ({ lang, storeUrl, onContactClick, onP
             {data.tag[lang]}
           </div>
           <Heading className="text-3xl sm:text-4xl md:text-[2.75rem] lg:text-5xl max-w-6xl mx-auto font-heading font-black italic mb-4 md:mb-6 uppercase tracking-tight text-balance">
-            {data.pageTitle[lang]}
+            {/* Title split at the dash: the first part stays on its own line on larger screens */}
+            {data.pageTitle[lang].split(String.fromCharCode(160) + '— ').map((part, i, all) => (
+              <React.Fragment key={i}>
+                {part}{i < all.length - 1 && <>{String.fromCharCode(160) + '—'}<br className="hidden md:block" />{' '}</>}
+              </React.Fragment>
+            ))}
           </Heading>
           <p className="text-white/85 text-sm sm:text-base md:text-lg max-w-2xl mx-auto text-balance">{data.pageSubtitle[lang]}</p>
         </div>
