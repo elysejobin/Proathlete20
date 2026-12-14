@@ -340,7 +340,7 @@ export const translations = {
     founder: {
       tag: "LES FONDATRICES",
       title: "CONÇU PAR DES PHYSIOTHÉRAPEUTES QUI CONNAISSENT LA RÉALITÉ SUR LE TERRAIN",
-      quote: "La performance commence sans blessure.",
+      quote: "La performance commence par un corps en santé, sans blessure.",
       founder1: {
         name: "Elyse Jobin",
         role: "Fondatrice et PDG",
