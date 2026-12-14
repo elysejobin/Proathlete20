@@ -71,7 +71,7 @@ const Programs: React.FC<ProgramsProps> = ({ lang, storeUrl, onContactClick, onP
             {/* Title split at the dash: the first part stays on its own line on larger screens */}
             {data.pageTitle[lang].split(String.fromCharCode(160) + '— ').map((part, i, all) => (
               <React.Fragment key={i}>
-                {part}{i < all.length - 1 && <>{String.fromCharCode(160) + '—'}<br className="hidden md:block" />{' '}</>}
+                <span className="md:block">{part}{i < all.length - 1 && String.fromCharCode(160) + '—'}</span>{i < all.length - 1 && ' '}
               </React.Fragment>
             ))}
           </Heading>
