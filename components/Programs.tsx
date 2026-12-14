@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Dumbbell, ShieldCheck, Flame, BatteryCharging, TrendingUp, Smartphone, ChevronRight } from 'lucide-react';
+import { Dumbbell, ShieldCheck, Flame, BatteryCharging, TrendingUp, Smartphone, ChevronRight, Check } from 'lucide-react';
 import data from '../data/programs.json';
 
 type Lang = 'en' | 'fr';
@@ -114,6 +114,54 @@ const Programs: React.FC<ProgramsProps> = ({ lang, storeUrl, onContactClick, onP
             <button type="button" onClick={onSeeAll} className="inline-flex items-center gap-2 bg-[#005776] hover:bg-[#006b91] text-white px-6 py-3.5 rounded-full font-bold uppercase tracking-[0.15em] text-xs transition-colors">
               {data.seeAll[lang]} <ChevronRight size={16} />
             </button>
+          </div>
+        )}
+
+        {/* Features by plan (Programs page). Plans with "standby": true in data/programs.json are hidden. */}
+        {isFull && (
+          <div className="mb-16 md:mb-24">
+            <div className="text-center mb-8 md:mb-12">
+              <div className="inline-flex items-center gap-2 bg-[#005776]/20 border border-[#5CE1E6]/30 px-3.5 py-1.5 rounded-full text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase text-[#5CE1E6] mb-5">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#5CE1E6]" />
+                {data.features.tag[lang]}
+              </div>
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading font-black italic uppercase tracking-tight text-white mb-3">{data.features.title[lang]}</h2>
+              <p className="text-white/80 text-sm sm:text-base md:text-lg max-w-2xl mx-auto">{data.features.subtitle[lang]}</p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5">
+              {data.features.plans.filter(p => !('standby' in p && p.standby)).map(plan => {
+                const hl = 'highlight' in plan && plan.highlight;
+                return (
+                  <div key={plan.id} className={`relative flex flex-col rounded-2xl md:rounded-3xl p-6 md:p-7 border ${hl ? 'bg-[#005776]/25 border-[#5CE1E6]/50' : 'bg-[#005776]/10 border-white/10'}`}>
+                    {'badge' in plan && plan.badge && (
+                      <span className="absolute -top-3 left-6 bg-[#5CE1E6] text-[#001724] text-[10px] font-black uppercase tracking-widest rounded-full px-3 py-1">{plan.badge[lang]}</span>
+                    )}
+                    <h3 className="text-2xl md:text-3xl font-heading font-black italic uppercase tracking-wide text-white mb-5">{plan.name[lang]}</h3>
+                    <ul className="space-y-4">
+                      {plan.items.map(item => (
+                        <li key={item.title.en} className="flex gap-3">
+                          <span className="w-6 h-6 rounded-full bg-[#5CE1E6]/15 flex items-center justify-center shrink-0 mt-0.5">
+                            <Check className="w-3.5 h-3.5 text-[#5CE1E6]" />
+                          </span>
+                          <div>
+                            <p className="text-white font-bold text-sm sm:text-base">{item.title[lang]}</p>
+                            <p className="text-white/75 text-sm leading-relaxed">{item.text[lang]}</p>
+                          </div>
+                        </li>
+                      ))}
+                    </ul>
+                    {'note' in plan && plan.note && (
+                      <p className="mt-5 pt-4 border-t border-white/10 text-white/60 text-xs italic leading-relaxed">{plan.note[lang]}</p>
+                    )}
+                    {hl && (
+                      <button type="button" onClick={onContactClick} className="mt-6 self-start inline-flex items-center gap-2 bg-[#005776] hover:bg-[#006b91] text-white px-6 py-3 rounded-full font-bold uppercase tracking-[0.15em] text-xs transition-colors">
+                        {data.features.contact[lang]} <ChevronRight size={16} />
+                      </button>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
           </div>
         )}
 
