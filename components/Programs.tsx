@@ -15,6 +15,24 @@ interface ProgramsProps {
   onBackToHome?: () => void;
 }
 
+const APPLE_STORE_URL = 'https://apps.apple.com/ca/app/pro-athlete-training-app/id6768344217';
+const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=ca.proathlete.proathlete';
+
+// "Start training for free" CTA: the label, then one button per store.
+const StoreCta: React.FC<{ label: string; center?: boolean }> = ({ label, center }) => (
+  <div className={`flex flex-col gap-3 ${center ? 'items-center text-center' : 'items-start'}`}>
+    <p className="text-white font-bold uppercase tracking-[0.15em] text-xs sm:text-sm">{label}</p>
+    <div className={`flex flex-wrap gap-3 ${center ? 'justify-center' : ''}`}>
+      <a href={APPLE_STORE_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#005776] hover:bg-[#006b91] text-white px-6 py-3 rounded-full font-bold uppercase tracking-[0.15em] text-xs transition-colors">
+        App Store <ChevronRight size={16} />
+      </a>
+      <a href={GOOGLE_PLAY_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border border-white/25 hover:border-white text-white px-6 py-3 rounded-full font-bold uppercase tracking-[0.15em] text-xs transition-colors">
+        Google Play <ChevronRight size={16} />
+      </a>
+    </div>
+  </div>
+);
+
 const ICONS: Record<string, React.ElementType> = {
   strength: Dumbbell,
   prevention: ShieldCheck,
@@ -49,14 +67,19 @@ const Programs: React.FC<ProgramsProps> = ({ lang, storeUrl, onContactClick, onP
             <span className="w-1.5 h-1.5 rounded-full bg-[#5CE1E6]" />
             {data.tag[lang]}
           </div>
-          <Heading className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-black italic mb-4 md:mb-6 uppercase tracking-tight text-balance">
-            {data.title[lang]}
+          <Heading className="text-3xl sm:text-4xl md:text-[2.75rem] lg:text-5xl max-w-6xl mx-auto font-heading font-black italic mb-4 md:mb-6 uppercase tracking-tight text-balance">
+            {/* Title split at the dash: the first part stays on its own line on larger screens */}
+            {data.pageTitle[lang].split(String.fromCharCode(160) + '— ').map((part, i, all) => (
+              <React.Fragment key={i}>
+                <span className="md:block">{part}{i < all.length - 1 && String.fromCharCode(160) + '—'}</span>{i < all.length - 1 && ' '}
+              </React.Fragment>
+            ))}
           </Heading>
-          <p className="text-white/85 text-sm sm:text-base md:text-lg max-w-2xl mx-auto text-balance">{data.subtitle[lang]}</p>
+          <p className="text-white/85 text-sm sm:text-base md:text-lg max-w-2xl mx-auto text-balance">{data.pageSubtitle[lang]}</p>
         </div>
 
         {/* Program cards */}
-        <div className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5 ${isFull ? 'mb-16 md:mb-24' : 'mb-10'}`}>
+        <div className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5 ${isFull ? 'mb-8 md:mb-10' : 'mb-10'}`}>
           {data.programs.map(p => {
             const Icon = ICONS[p.icon];
             return (
@@ -78,6 +101,13 @@ const Programs: React.FC<ProgramsProps> = ({ lang, storeUrl, onContactClick, onP
             );
           })}
         </div>
+
+        {/* CTA under the program cards (Programs page) */}
+        {isFull && (
+          <div className="flex justify-center mb-16 md:mb-24">
+            <StoreCta label={data.pageCta[lang]} center />
+          </div>
+        )}
 
         {!isFull && onSeeAll && (
           <div className="flex justify-center">
@@ -136,9 +166,7 @@ const Programs: React.FC<ProgramsProps> = ({ lang, storeUrl, onContactClick, onP
               </ol>
               <div className="flex flex-wrap items-center gap-4 mt-6">
                 {week.cta.type === 'store' ? (
-                  <a href={storeUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#005776] hover:bg-[#006b91] text-white px-6 py-3 rounded-full font-bold uppercase tracking-[0.15em] text-xs transition-colors">
-                    {week.cta.label[lang]} <ChevronRight size={16} />
-                  </a>
+                  <StoreCta label={week.cta.label[lang]} />
                 ) : (
                   <button type="button" onClick={week.cta.type === 'pricing' ? onPricingClick : onContactClick} className="inline-flex items-center gap-2 bg-[#005776] hover:bg-[#006b91] text-white px-6 py-3 rounded-full font-bold uppercase tracking-[0.15em] text-xs transition-colors">
                     {week.cta.label[lang]} <ChevronRight size={16} />

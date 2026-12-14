@@ -2,6 +2,9 @@
   "_help": "Programs section on the homepage (components/Programs.tsx). Edit text here; FR and EN side by side.",
   "tag": { "en": "Training programs", "fr": "Programmes d'entraînement" },
   "title": { "en": "What you get in the app", "fr": "Ce qui vous attend dans l'app" },
+  "pageTitle": { "en": "Personalized training programs — created by health professionals adapted to your goals", "fr": "Des programmes d'entraînement sur mesure — conçus par des professionnels de la santé qui correspondent à vos objectifs" },
+  "pageSubtitle": { "en": "Sport-specific programs, exercises and injury prevention. To perform at your best.", "fr": "Des programmes, des exercices et de la prévention des blessures propres à votre sport. Pour performer à votre meilleur." },
+  "pageCta": { "en": "Start training for free today", "fr": "Essayez nos programmes gratuitement" },
   "seeAll": { "en": "See the programs and a typical week", "fr": "Voir les programmes et une semaine type" },
   "subtitle": {
     "en": "Programs designed by health professionals for your sport. Here is exactly what's inside, and what a training week looks like.",
@@ -126,8 +129,8 @@
         "cta": {
           "type": "store",
           "label": {
-            "en": "Download the app for free",
-            "fr": "Téléchargez l'app gratuitement"
+            "en": "Start training for free",
+            "fr": "Essayez nos programmes gratuitement"
           }
         }
       },
