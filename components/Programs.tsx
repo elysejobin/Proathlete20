@@ -119,7 +119,7 @@ const Programs: React.FC<ProgramsProps> = ({ lang, storeUrl, onContactClick, onP
 
         {/* Features by plan (Programs page). Plans with "standby": true in data/programs.json are hidden. */}
         {isFull && (
-          <div className="mb-16 md:mb-24">
+          <div id="features" className="mb-16 md:mb-24 scroll-mt-24">
             <div className="text-center mb-8 md:mb-12">
               <div className="inline-flex items-center gap-2 bg-[#005776]/20 border border-[#5CE1E6]/30 px-3.5 py-1.5 rounded-full text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase text-[#5CE1E6] mb-5">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#5CE1E6]" />
