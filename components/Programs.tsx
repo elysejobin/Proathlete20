@@ -49,14 +49,14 @@ const Programs: React.FC<ProgramsProps> = ({ lang, storeUrl, onContactClick, onP
             <span className="w-1.5 h-1.5 rounded-full bg-[#5CE1E6]" />
             {data.tag[lang]}
           </div>
-          <Heading className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-black italic mb-4 md:mb-6 uppercase tracking-tight text-balance">
-            {data.title[lang]}
+          <Heading className={`${isFull ? 'text-3xl sm:text-4xl md:text-5xl lg:text-6xl max-w-5xl mx-auto' : 'text-4xl sm:text-5xl md:text-6xl lg:text-7xl'} font-heading font-black italic mb-4 md:mb-6 uppercase tracking-tight text-balance`}>
+            {isFull ? data.pageTitle[lang] : data.title[lang]}
           </Heading>
-          <p className="text-white/85 text-sm sm:text-base md:text-lg max-w-2xl mx-auto text-balance">{data.subtitle[lang]}</p>
+          <p className="text-white/85 text-sm sm:text-base md:text-lg max-w-2xl mx-auto text-balance">{isFull ? data.pageSubtitle[lang] : data.subtitle[lang]}</p>
         </div>
 
         {/* Program cards */}
-        <div className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5 ${isFull ? 'mb-16 md:mb-24' : 'mb-10'}`}>
+        <div className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5 ${isFull ? 'mb-8 md:mb-10' : 'mb-10'}`}>
           {data.programs.map(p => {
             const Icon = ICONS[p.icon];
             return (
@@ -78,6 +78,15 @@ const Programs: React.FC<ProgramsProps> = ({ lang, storeUrl, onContactClick, onP
             );
           })}
         </div>
+
+        {/* CTA under the program cards (Programs page) */}
+        {isFull && (
+          <div className="flex justify-center mb-16 md:mb-24">
+            <a href={storeUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#005776] hover:bg-[#006b91] text-white px-7 py-4 rounded-full font-bold uppercase tracking-[0.15em] text-xs sm:text-sm transition-colors">
+              {data.pageCta[lang]} <ChevronRight size={16} />
+            </a>
+          </div>
+        )}
 
         {!isFull && onSeeAll && (
           <div className="flex justify-center">
