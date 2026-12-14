@@ -6,6 +6,54 @@
   "pageSubtitle": { "en": "Sport-specific programs, exercises and injury prevention. To perform at your best.", "fr": "Des programmes, des exercices et de la prévention des blessures propres à votre sport. Pour performer à votre meilleur." },
   "pageCta": { "en": "Start training for free today", "fr": "Essayez nos programmes gratuitement" },
   "seeAll": { "en": "See the programs and a typical week", "fr": "Voir les programmes et une semaine type" },
+  "features": {
+    "_help": "Features by plan, shown between the program cards and the typical week on the Programs page. Set \"standby\": true to hide a plan.",
+    "tag": { "en": "Features", "fr": "Fonctionnalités" },
+    "title": { "en": "More than programs", "fr": "Plus que des programmes" },
+    "subtitle": { "en": "Depending on your plan, the app also gives you these tools.", "fr": "Selon votre forfait, l'app vous donne aussi ces outils." },
+    "contact": { "en": "Talk to our team", "fr": "Parler à notre équipe" },
+    "plans": [
+      {
+        "id": "athlete",
+        "name": { "en": "Athlete Premium", "fr": "Athlète Premium" },
+        "items": [
+          { "title": { "en": "Personalized programs", "fr": "Programmes personnalisés" }, "text": { "en": "Our algorithm builds training programs tailored to you.", "fr": "Notre algorithme crée des programmes d'entraînement adaptés à vous." } },
+          { "title": { "en": "Performance tracking", "fr": "Suivi de performance" }, "text": { "en": "Your training data and history.", "fr": "Vos données et votre historique d'entraînement." } },
+          { "title": { "en": "Followed by your coach", "fr": "Suivi par votre entraîneur(e)" }, "text": { "en": "Your coach can follow your progress when your team uses the app.", "fr": "Votre entraîneur(e) peut suivre votre progression lorsque votre équipe utilise l'app." } }
+        ]
+      },
+      {
+        "id": "coach",
+        "name": { "en": "Coach Premium", "fr": "Coach Premium" },
+        "items": [
+          { "title": { "en": "Personalized programs", "fr": "Programmes personnalisés" }, "text": { "en": "Our algorithm builds training programs tailored to your team.", "fr": "Notre algorithme crée des programmes d'entraînement adaptés à votre équipe." } },
+          { "title": { "en": "Up to 3 teams", "fr": "Jusqu'à 3 équipes" }, "text": { "en": "Assign programs to each team separately.", "fr": "Assignez des programmes à chacune de vos équipes." } },
+          { "title": { "en": "Bodyweight strength programs", "fr": "Programmes de force au poids du corps" }, "text": { "en": "Weighted strength programs are not included.", "fr": "Les programmes de musculation avec charges ne sont pas inclus." } }
+        ],
+        "note": { "en": "To add athletes to your team, they also need to be Premium users (see the Organization option).", "fr": "Pour ajouter des athlètes à votre équipe, ils doivent aussi être utilisateurs Premium (voir l'option Organisation)." }
+      },
+      {
+        "id": "coach-elite",
+        "standby": true,
+        "name": { "en": "Coach Elite", "fr": "Coach Elite" },
+        "items": [
+          { "title": { "en": "Everything in Coach Premium", "fr": "Tout ce qu'offre Coach Premium" }, "text": { "en": "Plus weighted strength programs.", "fr": "En plus des programmes de musculation avec charges." } }
+        ]
+      },
+      {
+        "id": "organization",
+        "highlight": true,
+        "badge": { "en": "Recommended for teams", "fr": "Recommandé pour les équipes" },
+        "name": { "en": "Organization", "fr": "Organisation" },
+        "items": [
+          { "title": { "en": "Everything, for everyone", "fr": "Tout, pour tout le monde" }, "text": { "en": "Your whole organization gets everything in Athlete Premium and Coach Premium, including weighted strength programs.", "fr": "Toute votre organisation a accès à tout ce qu'offrent Athlète Premium et Coach Premium, y compris les programmes de musculation avec charges." } },
+          { "title": { "en": "Team tracking", "fr": "Suivi d'équipe" }, "text": { "en": "Each coach adds their athletes to their team and tracks each athlete's training data and engagement.", "fr": "Chaque entraîneur(e) ajoute ses athlètes à son équipe et suit les données d'entraînement et l'engagement de chacun(e)." } },
+          { "title": { "en": "Programs assigned by the coach", "fr": "Programmes assignés par l'entraîneur(e)" }, "text": { "en": "Coaches assign programs to their team.", "fr": "L'entraîneur(e) assigne des programmes à son équipe." } },
+          { "title": { "en": "Admin account", "fr": "Compte administrateur" }, "text": { "en": "Manage all your users from one admin account.", "fr": "Gérez tous vos utilisateurs à partir d'un compte administrateur." } }
+        ]
+      }
+    ]
+  },
   "subtitle": {
     "en": "Programs designed by health professionals for your sport. Here is exactly what's inside, and what a training week looks like.",
     "fr": "Des programmes conçus par des professionnels de la santé pour votre sport. Voici exactement ce qu'il y a dedans, et à quoi ressemble une semaine d'entraînement."
