@@ -6,6 +6,290 @@
   "pageSubtitle": { "en": "Sport-specific programs, exercises and injury prevention. To perform at your best.", "fr": "Des programmes, des exercices et de la prévention des blessures propres à votre sport. Pour performer à votre meilleur." },
   "pageCta": { "en": "Start training for free today", "fr": "Essayez nos programmes gratuitement" },
   "seeAll": { "en": "See the programs and a typical week", "fr": "Voir les programmes et une semaine type" },
+  "features": {
+    "_help": "Features by plan, shown between the program cards and the typical week on the Programs page. Set \"standby\": true to hide a plan.",
+    "tag": { "en": "Features", "fr": "Fonctionnalités" },
+    "title": { "en": "More than programs", "fr": "Plus que des programmes" },
+    "subtitle": { "en": "Depending on your plan, the app also gives you these tools.", "fr": "Selon votre forfait, l'app vous donne aussi ces outils." },
+    "contact": { "en": "Talk to our team", "fr": "Parler à notre équipe" },
+    "plans": [
+      {
+        "id": "free",
+        "name": {
+          "en": "Free",
+          "fr": "Gratuit"
+        },
+        "items": [
+          {
+            "title": {
+              "en": "Warm-ups",
+              "fr": "Échauffements"
+            },
+            "text": {
+              "en": "Neuromuscular warm-ups for every sport.",
+              "fr": "Des échauffements neuromusculaires pour tous les sports."
+            }
+          },
+          {
+            "title": {
+              "en": "Injury prevention",
+              "fr": "Prévention des blessures"
+            },
+            "text": {
+              "en": "Essential injury prevention programs.",
+              "fr": "Des programmes de prévention des blessures essentiels."
+            }
+          },
+          {
+            "title": {
+              "en": "Mobility and recovery",
+              "fr": "Mobilité et récupération"
+            },
+            "text": {
+              "en": "Mobility and recovery exercises.",
+              "fr": "Des exercices de mobilité et de récupération."
+            }
+          },
+          {
+            "title": {
+              "en": "Video and technique for every exercise",
+              "fr": "Vidéo et technique pour chaque exercice"
+            },
+            "text": {
+              "en": "A demonstration video and a technical description of each exercise.",
+              "fr": "Une vidéo de démonstration et une description technique de chaque exercice."
+            }
+          }
+        ]
+      },
+      {
+        "id": "athlete",
+        "name": {
+          "en": "Athlete Premium",
+          "fr": "Athlète Premium"
+        },
+        "items": [
+          {
+            "title": {
+              "en": "Personalized programs",
+              "fr": "Programmes personnalisés"
+            },
+            "text": {
+              "en": "Our algorithm builds training programs tailored to you.",
+              "fr": "Notre algorithme crée des programmes d'entraînement adaptés à vous."
+            }
+          },
+          {
+            "title": {
+              "en": "Programs for your sport",
+              "fr": "Programmes propres à votre sport"
+            },
+            "text": {
+              "en": "Sport-specific programs for basketball and soccer.",
+              "fr": "Des programmes spécifiques au basketball et au soccer."
+            }
+          },
+          {
+            "title": {
+              "en": "New workouts every 4–6 weeks",
+              "fr": "Nouveaux entraînements aux 4 à 6 semaines"
+            },
+            "text": {
+              "en": "Your programs progress so you keep improving.",
+              "fr": "Vos programmes évoluent pour que vous continuiez à progresser."
+            }
+          },
+          {
+            "title": {
+              "en": "Video and technique for every exercise",
+              "fr": "Vidéo et technique pour chaque exercice"
+            },
+            "text": {
+              "en": "A demonstration video and a technical description of each exercise.",
+              "fr": "Une vidéo de démonstration et une description technique de chaque exercice."
+            }
+          },
+          {
+            "title": {
+              "en": "Performance tracking",
+              "fr": "Suivi de performance"
+            },
+            "text": {
+              "en": "Your training data and history.",
+              "fr": "Vos données et votre historique d'entraînement."
+            }
+          },
+          {
+            "title": {
+              "en": "Followed by your coach",
+              "fr": "Suivi par votre entraîneur(e)"
+            },
+            "text": {
+              "en": "Your coach can follow your progress when your team uses the app.",
+              "fr": "Votre entraîneur(e) peut suivre votre progression lorsque votre équipe utilise l'app."
+            }
+          }
+        ]
+      },
+      {
+        "id": "coach",
+        "name": {
+          "en": "Coach Premium",
+          "fr": "Coach Premium"
+        },
+        "items": [
+          {
+            "title": {
+              "en": "Personalized programs",
+              "fr": "Programmes personnalisés"
+            },
+            "text": {
+              "en": "Our algorithm builds training programs tailored to your team.",
+              "fr": "Notre algorithme crée des programmes d'entraînement adaptés à votre équipe."
+            }
+          },
+          {
+            "title": {
+              "en": "Programs for your sport",
+              "fr": "Programmes propres à votre sport"
+            },
+            "text": {
+              "en": "Sport-specific programs for basketball and soccer.",
+              "fr": "Des programmes spécifiques au basketball et au soccer."
+            }
+          },
+          {
+            "title": {
+              "en": "New workouts every 4–6 weeks",
+              "fr": "Nouveaux entraînements aux 4 à 6 semaines"
+            },
+            "text": {
+              "en": "Your programs progress so you keep improving.",
+              "fr": "Vos programmes évoluent pour que vous continuiez à progresser."
+            }
+          },
+          {
+            "title": {
+              "en": "Video and technique for every exercise",
+              "fr": "Vidéo et technique pour chaque exercice"
+            },
+            "text": {
+              "en": "A demonstration video and a technical description of each exercise.",
+              "fr": "Une vidéo de démonstration et une description technique de chaque exercice."
+            }
+          },
+          {
+            "title": {
+              "en": "Up to 3 teams",
+              "fr": "Jusqu'à 3 équipes"
+            },
+            "text": {
+              "en": "Assign programs to each team separately.",
+              "fr": "Assignez des programmes à chacune de vos équipes."
+            }
+          },
+          {
+            "title": {
+              "en": "Bodyweight strength programs",
+              "fr": "Programmes de force au poids du corps"
+            },
+            "text": {
+              "en": "Weighted strength programs are not included.",
+              "fr": "Les programmes de musculation avec charges ne sont pas inclus."
+            }
+          }
+        ],
+        "note": {
+          "en": "To add athletes to your team, they also need to be Premium users (see the Organization option).",
+          "fr": "Pour ajouter des athlètes à votre équipe, ils doivent aussi être utilisateurs Premium (voir l'option Organisation)."
+        }
+      },
+      {
+        "id": "coach-elite",
+        "standby": true,
+        "name": {
+          "en": "Coach Elite",
+          "fr": "Coach Elite"
+        },
+        "items": [
+          {
+            "title": {
+              "en": "Everything in Coach Premium",
+              "fr": "Tout ce qu'offre Coach Premium"
+            },
+            "text": {
+              "en": "Plus weighted strength programs.",
+              "fr": "En plus des programmes de musculation avec charges."
+            }
+          }
+        ]
+      },
+      {
+        "id": "organization",
+        "highlight": true,
+        "badge": {
+          "en": "Recommended for teams",
+          "fr": "Recommandé pour les équipes"
+        },
+        "name": {
+          "en": "Organization",
+          "fr": "Organisation"
+        },
+        "items": [
+          {
+            "title": {
+              "en": "Everything, for everyone",
+              "fr": "Tout, pour tout le monde"
+            },
+            "text": {
+              "en": "Your whole organization gets everything in Athlete Premium and Coach Premium, including weighted strength programs.",
+              "fr": "Toute votre organisation a accès à tout ce qu'offrent Athlète Premium et Coach Premium, y compris les programmes de musculation avec charges."
+            }
+          },
+          {
+            "title": {
+              "en": "Team tracking",
+              "fr": "Suivi d'équipe"
+            },
+            "text": {
+              "en": "Each coach adds their athletes to their team and tracks each athlete's training data and engagement.",
+              "fr": "Chaque entraîneur(e) ajoute ses athlètes à son équipe et suit les données d'entraînement et l'engagement de chacun(e)."
+            }
+          },
+          {
+            "title": {
+              "en": "Programs assigned by the coach",
+              "fr": "Programmes assignés par l'entraîneur(e)"
+            },
+            "text": {
+              "en": "Coaches assign programs to their team.",
+              "fr": "L'entraîneur(e) assigne des programmes à son équipe."
+            }
+          },
+          {
+            "title": {
+              "en": "Admin account",
+              "fr": "Compte administrateur"
+            },
+            "text": {
+              "en": "Manage all your users from one admin account.",
+              "fr": "Gérez tous vos utilisateurs à partir d'un compte administrateur."
+            }
+          },
+          {
+            "title": {
+              "en": "Implementation support",
+              "fr": "Accompagnement à l'implantation"
+            },
+            "text": {
+              "en": "Our team helps you roll out the app with your coaches and athletes.",
+              "fr": "Notre équipe vous accompagne pour implanter l'app auprès de vos entraîneur(e)s et athlètes."
+            }
+          }
+        ]
+      }
+    ]
+  },
   "subtitle": {
     "en": "Programs designed by health professionals for your sport. Here is exactly what's inside, and what a training week looks like.",
     "fr": "Des programmes conçus par des professionnels de la santé pour votre sport. Voici exactement ce qu'il y a dedans, et à quoi ressemble une semaine d'entraînement."
