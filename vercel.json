@@ -1,7 +1,5 @@
 {
   "redirects": [
-    { "source": "/fr/physiotherapie", "destination": "https://elysejobin.com/fr/physiotherapie", "permanent": true },
-    { "source": "/en/physiotherapy", "destination": "https://elysejobin.com/en/physiotherapy", "permanent": true },
     { "source": "/en", "destination": "/", "permanent": true },
     { "source": "/en/", "destination": "/", "permanent": true },
     { "source": "/fr", "destination": "/fr/", "permanent": true },
@@ -33,8 +31,8 @@
     { "source": "/fr/contact-us/", "destination": "/fr/#contact", "permanent": true },
     { "source": "/fr/my-account", "destination": "/fr/", "permanent": true },
     { "source": "/fr/my-account/", "destination": "/fr/", "permanent": true },
-    { "source": "/fr/physiotherapy", "destination": "https://elysejobin.com/fr/physiotherapie", "permanent": true },
-    { "source": "/fr/physiotherapy/", "destination": "https://elysejobin.com/fr/physiotherapie", "permanent": true },
+    { "source": "/fr/physiotherapy", "destination": "/fr/physiotherapie", "permanent": true },
+    { "source": "/fr/physiotherapy/", "destination": "/fr/physiotherapie", "permanent": true },
     { "source": "/fr/prevention-performance-program", "destination": "/fr/", "permanent": true },
     { "source": "/fr/prevention-performance-program/", "destination": "/fr/", "permanent": true },
     { "source": "/fr/programme-prevention-performance", "destination": "/fr/", "permanent": true },
@@ -49,8 +47,6 @@
     { "source": "/fr/terms-conditions/", "destination": "/fr/conditions/", "permanent": true },
     { "source": "/fr/termes-conditions", "destination": "/fr/conditions/", "permanent": true },
     { "source": "/fr/termes-conditions/", "destination": "/fr/conditions/", "permanent": true },
-    { "source": "/fr/physiotherapie/", "destination": "https://elysejobin.com/fr/physiotherapie", "permanent": true },
-    { "source": "/en/physiotherapy/", "destination": "https://elysejobin.com/en/physiotherapy", "permanent": true },
     { "source": "/en/subscription/", "destination": "/", "permanent": true },
     { "source": "/fr/abonnement/", "destination": "/fr/", "permanent": true },
     { "source": "/en/shop/", "destination": "/", "permanent": true },
